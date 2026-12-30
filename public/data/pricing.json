@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastRefresh": "2026-12-29T15:09:53.062Z",
+    "lastRefresh": "2026-12-30T14:29:09.792Z",
     "source": "https://openrouter.ai/api/v1/models",
     "note": "Historical price points are curated from public provider announcements (per million tokens, USD). `npm run refresh` pulls current live prices from OpenRouter for models with an `or` slug and appends a dated point when the price has changed."
   },
